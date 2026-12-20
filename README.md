@@ -1,5 +1,5 @@
 # Hi, I'm Derrick 👋!
 <p align="justify">I admire uniqueness and believe that a clearly focused mind can achieve anything...</p> 
 <!-- #quote-start -->
-<blockquote>&ldquo;When you get up in the morning, you have two choices - either to be happy or to be unhappy. Just choose to be happy.&rdquo; &mdash; <footer>Norman Vincent Peale</footer></blockquote>
+<blockquote>&ldquo;Be who you are and say what you feel because those who mind don&#039;t matter and those who matter don&#039;t mind.&rdquo; &mdash; <footer>Dr. Seuss</footer></blockquote>
 <!-- #quote-end -->
