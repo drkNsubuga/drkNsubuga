@@ -1,5 +1,5 @@
 # Hi, I'm Derrick 👋!
 <p align="justify">I admire uniqueness and believe that a clearly focused mind can achieve anything...</p> 
 <!-- #quote-start -->
-<blockquote>&ldquo;Success is not the key to happiness. Happiness is the key to success. If you love what you are doing, you will be successful.&rdquo; &mdash; <footer>Colin R. Davis</footer></blockquote>
+<blockquote>&ldquo;It is very obvious that we are not influenced by &#039;facts&#039; but by our interpretation of the facts.&rdquo; &mdash; <footer>Alfred Adler</footer></blockquote>
 <!-- #quote-end -->
